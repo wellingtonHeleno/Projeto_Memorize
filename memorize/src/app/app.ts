@@ -1,8 +1,8 @@
 import { Component, OnInit, inject, ViewChild, ElementRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { FlashcardService } from './services/flashcard.service';
-import { FlashcardItem, UserStatus } from './models/flashcard.models';
+import { FlashcardService } from './flashcard.service';
+import { FlashcardItem, UserStatus } from '../models/flashcard.models';
 
 @Component({
   selector: 'app-root',
