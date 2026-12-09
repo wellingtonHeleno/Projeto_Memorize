@@ -300,7 +300,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-router = APIRouter(prefix="/flashcards-api")
+router = APIRouter(prefix="/api_memorize")
 
 
 class AuthPayload(BaseModel):
@@ -368,7 +368,7 @@ def api_register(payload: AuthPayload, response: Response):
         value=token,
         httponly=True,
         samesite="lax",
-        path="/flashcards-api",
+        path="/api_memorize",
         max_age=60 * 60 * 24 * 30,
     )
     return {"ok": True, "status": status}
@@ -393,7 +393,7 @@ def api_login(payload: AuthPayload, response: Response):
         value=token,
         httponly=True,
         samesite="lax",
-        path="/flashcards-api",
+        path="/api_memorize",
         max_age=60 * 60 * 24 * 30,
     )
     return {"ok": True, "status": status}
@@ -404,7 +404,7 @@ def api_logout(response: Response, session_token: Optional[str] = Cookie(default
     if session_token:
         with get_db() as conn:
             conn.execute("DELETE FROM sessoes WHERE token = ?", (session_token,))
-    response.delete_cookie("session_token", path="/flashcards-api")
+    response.delete_cookie("session_token", path="/api_memorize")
     return {"ok": True}
 
 
