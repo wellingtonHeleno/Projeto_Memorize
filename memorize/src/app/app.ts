@@ -26,6 +26,8 @@ export class AppComponent implements OnInit {
   cardAtual: FlashcardItem | null = null;
   resposta = '';
   aguardandoProximo = false;
+  enviando = false;
+  bloqueadoAte = 0;
   feedbackMsg = '';
   feedbackTipo: '' | 'ok' | 'erro' = '';
 
@@ -68,6 +70,13 @@ export class AppComponent implements OnInit {
     });
   }
 
+  onAuthKeyDown(event: KeyboardEvent): void {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      this.autenticar('login');
+    }
+  }
+
   autenticar(acao: 'login' | 'register'): void {
     this.authErro = '';
     const req$ =
@@ -104,29 +113,41 @@ export class AppComponent implements OnInit {
         this.status = res.status;
         this.cardAtual = res.card;
         this.aguardandoProximo = false;
+        this.enviando = false;
+        this.bloqueadoAte = Date.now() + 250;
         this.resposta = '';
         this.feedbackMsg = '';
         this.feedbackTipo = '';
         setTimeout(() => {
           this.respInput?.nativeElement.focus();
-        }, 20);
+        }, 30);
       },
       error: (err: { status?: number }) => {
+        this.enviando = false;
         if (err?.status === 401) this.autenticado = false;
       },
     });
   }
 
-  onEnterInput(event: Event): void {
+  onKeyDownInput(event: KeyboardEvent): void {
+    if (event.key !== 'Enter' || event.isComposing) {
+      return;
+    }
     event.preventDefault();
     event.stopPropagation();
-    if (!this.cardAtual || this.aguardandoProximo) return;
-    if (!this.resposta.trim()) return;
-    this.processarAcao();
+
+    if (!this.cardAtual || this.aguardandoProximo || this.enviando) return;
+    if (Date.now() < this.bloqueadoAte) return;
+
+    const valorAtual = (this.respInput?.nativeElement.value ?? this.resposta).trim();
+    if (!valorAtual) return;
+
+    this.enviarResposta(valorAtual);
   }
 
-  processarAcao(): void {
-    if (!this.cardAtual) return;
+  onBotaoClick(): void {
+    if (!this.cardAtual || this.enviando) return;
+    if (Date.now() < this.bloqueadoAte) return;
 
     if (this.aguardandoProximo) {
       this.btnAcao?.nativeElement.blur();
@@ -134,7 +155,17 @@ export class AppComponent implements OnInit {
       return;
     }
 
-    this.api.responder(this.cardAtual.en, this.resposta).subscribe({
+    const valorAtual = (this.respInput?.nativeElement.value ?? this.resposta).trim();
+    if (!valorAtual) return;
+
+    this.enviarResposta(valorAtual);
+  }
+
+  private enviarResposta(valor: string): void {
+    if (!this.cardAtual || this.enviando) return;
+
+    this.enviando = true;
+    this.api.responder(this.cardAtual.en, valor).subscribe({
       next: (res: {
         acertou: boolean;
         exato: boolean;
@@ -144,6 +175,7 @@ export class AppComponent implements OnInit {
         amarelos: number;
         status: UserStatus;
       }) => {
+        this.enviando = false;
         this.cardAtual = {
           ...this.cardAtual!,
           verdes: res.verdes,
@@ -162,8 +194,10 @@ export class AppComponent implements OnInit {
           this.feedbackTipo = 'erro';
         }
         this.aguardandoProximo = true;
+        this.bloqueadoAte = Date.now() + 200;
       },
       error: (err: { status?: number }) => {
+        this.enviando = false;
         if (err?.status === 401) this.autenticado = false;
       },
     });
@@ -206,6 +240,13 @@ export class AppComponent implements OnInit {
 
   fecharModal(): void {
     this.modalAberto = false;
+  }
+
+  onModalKeyDown(event: KeyboardEvent): void {
+    if (event.key === 'Enter' && !event.isComposing) {
+      event.preventDefault();
+      this.salvarNovaPalavra();
+    }
   }
 
   salvarNovaPalavra(): void {

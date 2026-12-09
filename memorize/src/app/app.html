@@ -19,7 +19,7 @@
       [(ngModel)]="authPass"
       placeholder="mínimo 4 caracteres"
       autocomplete="current-password"
-      (keydown.enter)="autenticar('login')"
+      (keydown)="onAuthKeyDown($event)"
     />
 
     <div class="auth-btns">
@@ -91,10 +91,13 @@
         type="text"
         class="input-resp"
         [(ngModel)]="resposta"
-        [disabled]="!cardAtual || aguardandoProximo"
+        [disabled]="!cardAtual || aguardandoProximo || enviando"
         placeholder="Digite a tradução em português..."
         autocomplete="off"
-        (keydown.enter)="onEnterInput($event)"
+        autocorrect="off"
+        autocapitalize="off"
+        spellcheck="false"
+        (keydown)="onKeyDownInput($event)"
       />
 
       <button
@@ -102,8 +105,8 @@
         type="button"
         class="btn-primary"
         [class.proximo]="aguardandoProximo"
-        [disabled]="!cardAtual"
-        (click)="processarAcao()"
+        [disabled]="!cardAtual || enviando"
+        (click)="onBotaoClick()"
       >
         {{ aguardandoProximo ? 'Próxima (Enter)' : 'Verificar' }}
       </button>
@@ -137,7 +140,7 @@
         type="text"
         [(ngModel)]="novoPt"
         placeholder="ex: conhecimento, saber"
-        (keydown.enter)="salvarNovaPalavra()"
+        (keydown)="onModalKeyDown($event)"
       />
 
       <div class="modal-actions">
