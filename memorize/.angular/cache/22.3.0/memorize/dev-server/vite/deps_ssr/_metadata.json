@@ -1,0 +1,100 @@
+{
+  "hash": "8291dcdf",
+  "configHash": "c76a8b63",
+  "lockfileHash": "d2399aac",
+  "browserHash": "1561b7fe",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "1523f8ab",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "cdf1223c",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "096747d0",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "b986bcdd",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "62cd75b3",
+      "needsInterop": false
+    },
+    "@angular/platform-server/init": {
+      "src": "../../../../../../../node_modules/@angular/platform-server/fesm2022/init.mjs",
+      "file": "@angular_platform-server_init.js",
+      "fileHash": "f495833c",
+      "needsInterop": false
+    },
+    "@angular/ssr": {
+      "src": "../../../../../../../node_modules/@angular/ssr/fesm2022/ssr.mjs",
+      "file": "@angular_ssr.js",
+      "fileHash": "6d0ac8bc",
+      "needsInterop": false
+    },
+    "@angular/ssr/node": {
+      "src": "../../../../../../../node_modules/@angular/ssr/fesm2022/node.mjs",
+      "file": "@angular_ssr_node.js",
+      "fileHash": "36f0877a",
+      "needsInterop": false
+    },
+    "express": {
+      "src": "../../../../../../../node_modules/express/index.js",
+      "file": "express.js",
+      "fileHash": "2bfcb433",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "_xhr-chunk-DExfkf-X": {
+      "file": "_xhr-chunk-DExfkf-X.js",
+      "isDynamicEntry": false
+    },
+    "bundled-domino-DgEdsf31": {
+      "file": "bundled-domino-DgEdsf31.js",
+      "isDynamicEntry": false
+    },
+    "common-DymSEZJR": {
+      "file": "common-DymSEZJR.js",
+      "isDynamicEntry": false
+    },
+    "core-5Y8PEvbd": {
+      "file": "core-5Y8PEvbd.js",
+      "isDynamicEntry": false
+    },
+    "http-D8pgogDz": {
+      "file": "http-D8pgogDz.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-DOo424HC": {
+      "file": "platform-browser-DOo424HC.js",
+      "isDynamicEntry": false
+    },
+    "rolldown-runtime-DYf_mQCB": {
+      "file": "rolldown-runtime-DYf_mQCB.js",
+      "isDynamicEntry": false
+    },
+    "ssr-CcqfnrjJ": {
+      "file": "ssr-CcqfnrjJ.js",
+      "isDynamicEntry": false
+    },
+    "xhr2-Z3iAOjXs": {
+      "file": "xhr2-Z3iAOjXs.js",
+      "isDynamicEntry": true
+    }
+  }
+}
