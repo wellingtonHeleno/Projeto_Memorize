@@ -86,7 +86,7 @@
         {{ pontosTexto }}
       </div>
 
-      <input
+    <input
         #respInput
         type="text"
         class="input-resp"
@@ -108,7 +108,38 @@
         [disabled]="!cardAtual || enviando"
         (click)="onBotaoClick()"
       >
-        {{ aguardandoProximo ? 'Próxima (Enter)' : 'Verificar' }}
+        {{ enviando ? 'Verificando...' : aguardandoProximo ? 'Próxima (Enter)' : 'Verificar' }}
+      </button>
+
+      <div
+        class="feedback"
+        [class.ok]="feedbackTipo === 'ok'"
+        [class.erro]="feedbackTipo === 'erro'"
+      >
+        {{ feedbackMsg }}
+      </div><input
+        #respInput
+        type="text"
+        class="input-resp"
+        [(ngModel)]="resposta"
+        [disabled]="!cardAtual || aguardandoProximo || enviando"
+        placeholder="Digite a tradução em português..."
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="off"
+        spellcheck="false"
+        (keydown)="onKeyDownInput($event)"
+      />
+
+      <button
+        #btnAcao
+        type="button"
+        class="btn-primary"
+        [class.proximo]="aguardandoProximo"
+        [disabled]="!cardAtual || enviando"
+        (click)="onBotaoClick()"
+      >
+        {{ enviando ? 'Verificando...' : aguardandoProximo ? 'Próxima (Enter)' : 'Verificar' }}
       </button>
 
       <div
@@ -118,8 +149,6 @@
       >
         {{ feedbackMsg }}
       </div>
-    </div>
-  </div>
 
   <!-- Modal Adicionar Palavra -->
   <div class="modal-bg" [class.aberto]="modalAberto">

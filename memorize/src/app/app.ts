@@ -1,6 +1,7 @@
-import { Component, OnInit, inject, ViewChild, ElementRef } from '@angular/core';
+import { Component, OnInit, inject, ViewChild, ElementRef, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { finalize } from 'rxjs';
 import { FlashcardService } from './flashcard.service';
 import { FlashcardItem, UserStatus } from '../models/flashcard.models';
 
@@ -13,6 +14,7 @@ import { FlashcardItem, UserStatus } from '../models/flashcard.models';
 })
 export class AppComponent implements OnInit {
   private api = inject(FlashcardService);
+  private cdr = inject(ChangeDetectorRef);
 
   @ViewChild('respInput') respInput?: ElementRef<HTMLInputElement>;
   @ViewChild('btnAcao') btnAcao?: ElementRef<HTMLButtonElement>;
@@ -62,10 +64,12 @@ export class AppComponent implements OnInit {
       next: (res: { status: UserStatus }) => {
         this.status = res.status;
         this.autenticado = true;
+        this.cdr.markForCheck();
         this.carregarProximo();
       },
       error: () => {
         this.autenticado = false;
+        this.cdr.markForCheck();
       },
     });
   }
@@ -89,10 +93,12 @@ export class AppComponent implements OnInit {
         this.status = res.status;
         this.authPass = '';
         this.autenticado = true;
+        this.cdr.markForCheck();
         this.carregarProximo();
       },
       error: (err: { error?: { detail?: string } }) => {
         this.authErro = err?.error?.detail || 'Erro ao autenticar.';
+        this.cdr.markForCheck();
       },
     });
   }
@@ -103,30 +109,44 @@ export class AppComponent implements OnInit {
         this.autenticado = false;
         this.cardAtual = null;
         this.status = null;
+        this.cdr.markForCheck();
       },
     });
   }
 
   carregarProximo(): void {
-    this.api.proximo().subscribe({
-      next: (res: { status: UserStatus; card: FlashcardItem | null }) => {
-        this.status = res.status;
-        this.cardAtual = res.card;
-        this.aguardandoProximo = false;
-        this.enviando = false;
-        this.bloqueadoAte = Date.now() + 250;
-        this.resposta = '';
-        this.feedbackMsg = '';
-        this.feedbackTipo = '';
-        setTimeout(() => {
-          this.respInput?.nativeElement.focus();
-        }, 30);
-      },
-      error: (err: { status?: number }) => {
-        this.enviando = false;
-        if (err?.status === 401) this.autenticado = false;
-      },
-    });
+    this.api
+      .proximo()
+      .pipe(
+        finalize(() => {
+          this.enviando = false;
+          this.cdr.markForCheck();
+        })
+      )
+      .subscribe({
+        next: (res: { status: UserStatus; card: FlashcardItem | null }) => {
+          this.status = res.status;
+          this.cardAtual = res.card;
+          this.aguardandoProximo = false;
+          this.bloqueadoAte = Date.now() + 250;
+          this.resposta = '';
+          this.feedbackMsg = '';
+          this.feedbackTipo = '';
+          this.cdr.markForCheck();
+          setTimeout(() => {
+            this.respInput?.nativeElement.focus();
+          }, 30);
+        },
+        error: (err: { status?: number }) => {
+          if (err?.status === 401) {
+            this.autenticado = false;
+          } else {
+            this.feedbackMsg = `Erro ao carregar próxima palavra (${err?.status ?? 'rede'}).`;
+            this.feedbackTipo = 'erro';
+          }
+          this.cdr.markForCheck();
+        },
+      });
   }
 
   onKeyDownInput(event: KeyboardEvent): void {
@@ -140,7 +160,11 @@ export class AppComponent implements OnInit {
     if (Date.now() < this.bloqueadoAte) return;
 
     const valorAtual = (this.respInput?.nativeElement.value ?? this.resposta).trim();
-    if (!valorAtual) return;
+    if (!valorAtual) {
+      this.feedbackMsg = 'Digite uma tradução antes de verificar.';
+      this.feedbackTipo = 'erro';
+      return;
+    }
 
     this.enviarResposta(valorAtual);
   }
@@ -156,7 +180,12 @@ export class AppComponent implements OnInit {
     }
 
     const valorAtual = (this.respInput?.nativeElement.value ?? this.resposta).trim();
-    if (!valorAtual) return;
+    if (!valorAtual) {
+      this.feedbackMsg = 'Digite uma tradução antes de verificar.';
+      this.feedbackTipo = 'erro';
+      this.respInput?.nativeElement.focus();
+      return;
+    }
 
     this.enviarResposta(valorAtual);
   }
@@ -165,42 +194,61 @@ export class AppComponent implements OnInit {
     if (!this.cardAtual || this.enviando) return;
 
     this.enviando = true;
-    this.api.responder(this.cardAtual.en, valor).subscribe({
-      next: (res: {
-        acertou: boolean;
-        exato: boolean;
-        alvo: string;
-        traducoes: string[];
-        verdes: number;
-        amarelos: number;
-        status: UserStatus;
-      }) => {
-        this.enviando = false;
-        this.cardAtual = {
-          ...this.cardAtual!,
-          verdes: res.verdes,
-          amarelos: res.amarelos,
-        };
-        this.status = res.status;
+    this.feedbackMsg = '';
+    this.feedbackTipo = '';
+    this.cdr.markForCheck();
 
-        const trads = res.traducoes.join(', ');
-        if (res.acertou) {
-          this.feedbackMsg = res.exato
-            ? `Correto! (${trads})`
-            : `Correto (aproximado)! Tradução: ${res.alvo}`;
-          this.feedbackTipo = 'ok';
-        } else {
-          this.feedbackMsg = `Errado! Tradução esperada: ${trads}`;
+    this.api
+      .responder(this.cardAtual.en, valor)
+      .pipe(
+        finalize(() => {
+          this.enviando = false;
+          this.cdr.markForCheck();
+        })
+      )
+      .subscribe({
+        next: (res: {
+          acertou: boolean;
+          exato: boolean;
+          alvo: string;
+          traducoes: string[];
+          verdes: number;
+          amarelos: number;
+          status: UserStatus;
+        }) => {
+          this.cardAtual = {
+            ...this.cardAtual!,
+            verdes: res.verdes,
+            amarelos: res.amarelos,
+          };
+          this.status = res.status;
+
+          const trads = res.traducoes.join(', ');
+          if (res.acertou) {
+            this.feedbackMsg = res.exato
+              ? `Correto! (${trads})`
+              : `Correto (aproximado)! Tradução: ${trads}`;
+            this.feedbackTipo = 'ok';
+          } else {
+            this.feedbackMsg = `Errado! Tradução esperada: ${trads}`;
+            this.feedbackTipo = 'erro';
+          }
+          this.aguardandoProximo = true;
+          this.bloqueadoAte = Date.now() + 200;
+          this.cdr.markForCheck();
+        },
+        error: (err: { status?: number; error?: { detail?: string } }) => {
+          if (err?.status === 401) {
+            this.autenticado = false;
+            this.feedbackMsg = 'Sessão expirada. Faça login novamente.';
+          } else {
+            this.feedbackMsg =
+              err?.error?.detail || `Falha ao verificar resposta (${err?.status ?? 'sem resposta da API'}).`;
+          }
           this.feedbackTipo = 'erro';
-        }
-        this.aguardandoProximo = true;
-        this.bloqueadoAte = Date.now() + 200;
-      },
-      error: (err: { status?: number }) => {
-        this.enviando = false;
-        if (err?.status === 401) this.autenticado = false;
-      },
-    });
+          this.cdr.markForCheck();
+        },
+      });
   }
 
   falarPalavra(): void {
