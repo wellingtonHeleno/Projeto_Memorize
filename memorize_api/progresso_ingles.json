@@ -1,0 +1,9875 @@
+{
+  "turno": 20,
+  "palavras": [
+    {
+      "en": "the",
+      "pt": [
+        "o",
+        "a",
+        "os",
+        "as"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "be",
+      "pt": [
+        "ser",
+        "estar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "to",
+      "pt": [
+        "para",
+        "a"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "of",
+      "pt": [
+        "de",
+        "do",
+        "da"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "and",
+      "pt": [
+        "e"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "a",
+      "pt": [
+        "um",
+        "uma"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "in",
+      "pt": [
+        "em",
+        "dentro",
+        "no",
+        "na"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "that",
+      "pt": [
+        "que",
+        "aquele",
+        "aquela",
+        "isso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "have",
+      "pt": [
+        "ter",
+        "possuir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "I",
+      "pt": [
+        "eu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "it",
+      "pt": [
+        "isso",
+        "ele",
+        "ela"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "for",
+      "pt": [
+        "para",
+        "por"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "not",
+      "pt": [
+        "não"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "on",
+      "pt": [
+        "em",
+        "sobre",
+        "ligado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "with",
+      "pt": [
+        "com"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "he",
+      "pt": [
+        "ele"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "as",
+      "pt": [
+        "como",
+        "enquanto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "you",
+      "pt": [
+        "você",
+        "vocês",
+        "tu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "do",
+      "pt": [
+        "fazer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "at",
+      "pt": [
+        "em",
+        "no",
+        "na",
+        "às"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "this",
+      "pt": [
+        "este",
+        "esta",
+        "isto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "but",
+      "pt": [
+        "mas",
+        "porém"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "his",
+      "pt": [
+        "dele",
+        "seu",
+        "sua"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "by",
+      "pt": [
+        "por",
+        "pelo",
+        "pela",
+        "perto de"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "from",
+      "pt": [
+        "de",
+        "desde",
+        "a partir de"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "they",
+      "pt": [
+        "eles",
+        "elas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "we",
+      "pt": [
+        "nós"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "say",
+      "pt": [
+        "dizer",
+        "falar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "her",
+      "pt": [
+        "dela",
+        "seu",
+        "sua"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "she",
+      "pt": [
+        "ela"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "or",
+      "pt": [
+        "ou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "an",
+      "pt": [
+        "um",
+        "uma"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "will",
+      "pt": [
+        "vai",
+        "vontade",
+        "irá"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "my",
+      "pt": [
+        "meu",
+        "minha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "one",
+      "pt": [
+        "um",
+        "uma"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "all",
+      "pt": [
+        "tudo",
+        "todos",
+        "todas",
+        "todo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "would",
+      "pt": [
+        "iria",
+        "gostaria"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "there",
+      "pt": [
+        "lá",
+        "ali",
+        "há",
+        "existe"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "their",
+      "pt": [
+        "deles",
+        "delas",
+        "seus",
+        "suas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "what",
+      "pt": [
+        "o que",
+        "qual",
+        "que"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "so",
+      "pt": [
+        "então",
+        "tão",
+        "assim"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "up",
+      "pt": [
+        "cima",
+        "para cima",
+        "acima"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "out",
+      "pt": [
+        "fora",
+        "para fora"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "if",
+      "pt": [
+        "se"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "about",
+      "pt": [
+        "sobre",
+        "cerca de",
+        "a respeito de"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "who",
+      "pt": [
+        "quem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "get",
+      "pt": [
+        "pegar",
+        "conseguir",
+        "obter",
+        "receber"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "which",
+      "pt": [
+        "qual",
+        "que",
+        "o qual"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "go",
+      "pt": [
+        "ir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "me",
+      "pt": [
+        "me",
+        "mim",
+        "eu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "when",
+      "pt": [
+        "quando"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "make",
+      "pt": [
+        "fazer",
+        "criar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "can",
+      "pt": [
+        "poder",
+        "conseguir",
+        "lata"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "like",
+      "pt": [
+        "gostar",
+        "como"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "time",
+      "pt": [
+        "tempo",
+        "hora",
+        "vez"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "no",
+      "pt": [
+        "não",
+        "nenhum"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "just",
+      "pt": [
+        "apenas",
+        "só",
+        "acabou de",
+        "justo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "him",
+      "pt": [
+        "ele",
+        "lhe"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "know",
+      "pt": [
+        "saber",
+        "conhecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "take",
+      "pt": [
+        "pegar",
+        "levar",
+        "tomar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "people",
+      "pt": [
+        "pessoas",
+        "povo",
+        "gente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "into",
+      "pt": [
+        "em",
+        "para dentro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "year",
+      "pt": [
+        "ano"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "your",
+      "pt": [
+        "seu",
+        "sua",
+        "seus",
+        "suas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "good",
+      "pt": [
+        "bom",
+        "boa",
+        "bem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "some",
+      "pt": [
+        "algum",
+        "alguns",
+        "alguma",
+        "um pouco"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "could",
+      "pt": [
+        "poderia",
+        "pôde",
+        "conseguia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "them",
+      "pt": [
+        "eles",
+        "elas",
+        "lhes"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "see",
+      "pt": [
+        "ver",
+        "enxergar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "other",
+      "pt": [
+        "outro",
+        "outra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "than",
+      "pt": [
+        "do que",
+        "que"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "then",
+      "pt": [
+        "então",
+        "depois"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "now",
+      "pt": [
+        "agora"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "look",
+      "pt": [
+        "olhar",
+        "parecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "only",
+      "pt": [
+        "apenas",
+        "somente",
+        "só"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "come",
+      "pt": [
+        "vir",
+        "chegar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "its",
+      "pt": [
+        "seu",
+        "sua",
+        "dele",
+        "dela"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "over",
+      "pt": [
+        "sobre",
+        "acima",
+        "acabado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "think",
+      "pt": [
+        "pensar",
+        "achar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "also",
+      "pt": [
+        "também"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "back",
+      "pt": [
+        "voltar",
+        "costas",
+        "atrás",
+        "de volta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "after",
+      "pt": [
+        "depois",
+        "após"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "use",
+      "pt": [
+        "usar",
+        "utilizar",
+        "uso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "two",
+      "pt": [
+        "dois",
+        "duas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "how",
+      "pt": [
+        "como"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "our",
+      "pt": [
+        "nosso",
+        "nossa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "work",
+      "pt": [
+        "trabalho",
+        "trabalhar",
+        "funcionar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "first",
+      "pt": [
+        "primeiro",
+        "primeira"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "well",
+      "pt": [
+        "bem",
+        "poço"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "way",
+      "pt": [
+        "caminho",
+        "jeito",
+        "maneira",
+        "modo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "even",
+      "pt": [
+        "mesmo",
+        "até",
+        "par"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "new",
+      "pt": [
+        "novo",
+        "nova"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "want",
+      "pt": [
+        "querer",
+        "desejar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "because",
+      "pt": [
+        "porque",
+        "por causa de"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "any",
+      "pt": [
+        "qualquer",
+        "algum",
+        "nenhum"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "these",
+      "pt": [
+        "estes",
+        "estas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "give",
+      "pt": [
+        "dar",
+        "entregar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "day",
+      "pt": [
+        "dia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "most",
+      "pt": [
+        "maioria",
+        "mais"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "us",
+      "pt": [
+        "nós",
+        "nos"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "great",
+      "pt": [
+        "ótimo",
+        "grande",
+        "excelente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "between",
+      "pt": [
+        "entre"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "need",
+      "pt": [
+        "precisar",
+        "necessidade"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "large",
+      "pt": [
+        "grande",
+        "largo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "often",
+      "pt": [
+        "frequentemente",
+        "muitas vezes"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hand",
+      "pt": [
+        "mão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "high",
+      "pt": [
+        "alto",
+        "alta",
+        "elevado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "place",
+      "pt": [
+        "lugar",
+        "local",
+        "colocar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 10
+    },
+    {
+      "en": "hold",
+      "pt": [
+        "segurar",
+        "manter"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "free",
+      "pt": [
+        "livre",
+        "grátis",
+        "gratuito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "real",
+      "pt": [
+        "real",
+        "verdadeiro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "life",
+      "pt": [
+        "vida"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "few",
+      "pt": [
+        "poucos",
+        "poucas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "north",
+      "pt": [
+        "norte"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "open",
+      "pt": [
+        "abrir",
+        "aberto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "seem",
+      "pt": [
+        "parecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "together",
+      "pt": [
+        "juntos",
+        "juntas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "next",
+      "pt": [
+        "próximo",
+        "seguinte"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "white",
+      "pt": [
+        "branco",
+        "branca"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "children",
+      "pt": [
+        "crianças",
+        "filhos"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "begin",
+      "pt": [
+        "começar",
+        "iniciar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "walk",
+      "pt": [
+        "andar",
+        "caminhar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "example",
+      "pt": [
+        "exemplo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ease",
+      "pt": [
+        "facilidade",
+        "aliviar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "paper",
+      "pt": [
+        "papel"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "group",
+      "pt": [
+        "grupo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "always",
+      "pt": [
+        "sempre"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "music",
+      "pt": [
+        "música"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "those",
+      "pt": [
+        "aqueles",
+        "aquelas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "both",
+      "pt": [
+        "ambos",
+        "os dois"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mark",
+      "pt": [
+        "marca",
+        "marcar",
+        "nota"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "book",
+      "pt": [
+        "livro",
+        "reservar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "letter",
+      "pt": [
+        "carta",
+        "letra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "until",
+      "pt": [
+        "até"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mile",
+      "pt": [
+        "milha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "river",
+      "pt": [
+        "rio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "car",
+      "pt": [
+        "carro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "feet",
+      "pt": [
+        "pés"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "care",
+      "pt": [
+        "cuidado",
+        "cuidar",
+        "importar-se"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "second",
+      "pt": [
+        "segundo",
+        "segunda"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "enough",
+      "pt": [
+        "suficiente",
+        "bastante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "plain",
+      "pt": [
+        "simples",
+        "planície",
+        "comum"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "girl",
+      "pt": [
+        "menina",
+        "garota"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "usual",
+      "pt": [
+        "habitual",
+        "comum",
+        "normal"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "young",
+      "pt": [
+        "jovem",
+        "novo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ready",
+      "pt": [
+        "pronto",
+        "pronta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "above",
+      "pt": [
+        "acima",
+        "sobre"
+      ],
+      "verdes": 0,
+      "amarelos": 1,
+      "proximo_turno": 22
+    },
+    {
+      "en": "ever",
+      "pt": [
+        "já",
+        "sempre",
+        "alguma vez"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "red",
+      "pt": [
+        "vermelho",
+        "vermelha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "list",
+      "pt": [
+        "lista",
+        "listar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "though",
+      "pt": [
+        "embora",
+        "apesar de"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "feel",
+      "pt": [
+        "sentir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "talk",
+      "pt": [
+        "falar",
+        "conversar",
+        "conversa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bird",
+      "pt": [
+        "pássaro",
+        "ave"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "soon",
+      "pt": [
+        "logo",
+        "em breve"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "body",
+      "pt": [
+        "corpo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dog",
+      "pt": [
+        "cachorro",
+        "cão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "family",
+      "pt": [
+        "família"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "direct",
+      "pt": [
+        "direto",
+        "dirigir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pose",
+      "pt": [
+        "pose",
+        "posar",
+        "apresentar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "leave",
+      "pt": [
+        "sair",
+        "deixar",
+        "partir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "song",
+      "pt": [
+        "música",
+        "canção"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "measure",
+      "pt": [
+        "medir",
+        "medida"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "door",
+      "pt": [
+        "porta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "product",
+      "pt": [
+        "produto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "black",
+      "pt": [
+        "preto",
+        "negro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "short",
+      "pt": [
+        "curto",
+        "baixo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "numeral",
+      "pt": [
+        "numeral",
+        "número"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "class",
+      "pt": [
+        "aula",
+        "classe",
+        "turma"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wind",
+      "pt": [
+        "vento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "question",
+      "pt": [
+        "pergunta",
+        "questão",
+        "perguntar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "happen",
+      "pt": [
+        "acontecer",
+        "ocorrer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "complete",
+      "pt": [
+        "completo",
+        "completar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ship",
+      "pt": [
+        "navio",
+        "enviar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "area",
+      "pt": [
+        "área",
+        "região"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "half",
+      "pt": [
+        "metade",
+        "meio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rock",
+      "pt": [
+        "pedra",
+        "rocha",
+        "balançar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "order",
+      "pt": [
+        "ordem",
+        "pedido",
+        "ordenar",
+        "pedir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fire",
+      "pt": [
+        "fogo",
+        "incêndio",
+        "demitir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "south",
+      "pt": [
+        "sul"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "problem",
+      "pt": [
+        "problema"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "piece",
+      "pt": [
+        "pedaço",
+        "peça"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "told",
+      "pt": [
+        "disse",
+        "contou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "knew",
+      "pt": [
+        "sabia",
+        "soube",
+        "conhecia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pass",
+      "pt": [
+        "passar",
+        "passe"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "since",
+      "pt": [
+        "desde",
+        "já que"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "top",
+      "pt": [
+        "topo",
+        "cima",
+        "melhor"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "whole",
+      "pt": [
+        "inteiro",
+        "todo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "king",
+      "pt": [
+        "rei"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "space",
+      "pt": [
+        "espaço"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "heard",
+      "pt": [
+        "ouviu",
+        "escutou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "best",
+      "pt": [
+        "melhor"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hour",
+      "pt": [
+        "hora"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "better",
+      "pt": [
+        "melhor"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "true",
+      "pt": [
+        "verdadeiro",
+        "verdade"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "during",
+      "pt": [
+        "durante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hundred",
+      "pt": [
+        "cem",
+        "centena"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "five",
+      "pt": [
+        "cinco"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "remember",
+      "pt": [
+        "lembrar",
+        "recordar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "step",
+      "pt": [
+        "passo",
+        "degrau",
+        "pisar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "early",
+      "pt": [
+        "cedo",
+        "início"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "west",
+      "pt": [
+        "oeste"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ground",
+      "pt": [
+        "chão",
+        "solo",
+        "terra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "interest",
+      "pt": [
+        "interesse",
+        "juros"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "reach",
+      "pt": [
+        "alcançar",
+        "chegar",
+        "atingir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fast",
+      "pt": [
+        "rápido",
+        "veloz"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "verb",
+      "pt": [
+        "verbo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sing",
+      "pt": [
+        "cantar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "listen",
+      "pt": [
+        "ouvir",
+        "escutar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "six",
+      "pt": [
+        "seis"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "table",
+      "pt": [
+        "mesa",
+        "tabela"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "travel",
+      "pt": [
+        "viajar",
+        "viagem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "less",
+      "pt": [
+        "menos"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "morning",
+      "pt": [
+        "manhã"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ten",
+      "pt": [
+        "dez"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "simple",
+      "pt": [
+        "simples"
+      ],
+      "verdes": 1,
+      "amarelos": 0,
+      "proximo_turno": 19
+    },
+    {
+      "en": "several",
+      "pt": [
+        "vários",
+        "diversos"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "vowel",
+      "pt": [
+        "vogal"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "toward",
+      "pt": [
+        "em direção a",
+        "para"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "war",
+      "pt": [
+        "guerra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lay",
+      "pt": [
+        "colocar",
+        "deitar",
+        "pôr"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "against",
+      "pt": [
+        "contra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pattern",
+      "pt": [
+        "padrão",
+        "modelo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "slow",
+      "pt": [
+        "lento",
+        "devagar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "center",
+      "pt": [
+        "centro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "love",
+      "pt": [
+        "amor",
+        "amar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "person",
+      "pt": [
+        "pessoa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "money",
+      "pt": [
+        "dinheiro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "serve",
+      "pt": [
+        "servir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "appear",
+      "pt": [
+        "aparecer",
+        "surgir",
+        "parecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "road",
+      "pt": [
+        "estrada",
+        "rua",
+        "caminho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "map",
+      "pt": [
+        "mapa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rain",
+      "pt": [
+        "chuva",
+        "chover"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rule",
+      "pt": [
+        "regra",
+        "governar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "govern",
+      "pt": [
+        "governar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pull",
+      "pt": [
+        "puxar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cold",
+      "pt": [
+        "frio",
+        "resfriado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "notice",
+      "pt": [
+        "notar",
+        "perceber",
+        "aviso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "voice",
+      "pt": [
+        "voz"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "unit",
+      "pt": [
+        "unidade"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "power",
+      "pt": [
+        "poder",
+        "força",
+        "energia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "town",
+      "pt": [
+        "cidade",
+        "vila"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fine",
+      "pt": [
+        "bem",
+        "bom",
+        "fino",
+        "multa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "certain",
+      "pt": [
+        "certo",
+        "seguro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fly",
+      "pt": [
+        "voar",
+        "mosca"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fall",
+      "pt": [
+        "cair",
+        "outono",
+        "queda"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lead",
+      "pt": [
+        "liderar",
+        "levar",
+        "conduzir",
+        "chumbo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cry",
+      "pt": [
+        "chorar",
+        "gritar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dark",
+      "pt": [
+        "escuro",
+        "escuridão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "machine",
+      "pt": [
+        "máquina"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "note",
+      "pt": [
+        "nota",
+        "bilhete",
+        "anotar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wait",
+      "pt": [
+        "esperar",
+        "aguardar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "plan",
+      "pt": [
+        "plano",
+        "planejar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "figure",
+      "pt": [
+        "figura",
+        "número",
+        "imaginar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "star",
+      "pt": [
+        "estrela"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "box",
+      "pt": [
+        "caixa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "noun",
+      "pt": [
+        "substantivo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "field",
+      "pt": [
+        "campo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rest",
+      "pt": [
+        "descansar",
+        "descanso",
+        "resto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "correct",
+      "pt": [
+        "correto",
+        "corrigir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "able",
+      "pt": [
+        "capaz",
+        "apto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pound",
+      "pt": [
+        "libra",
+        "bater"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "done",
+      "pt": [
+        "feito",
+        "pronto",
+        "concluído"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "beauty",
+      "pt": [
+        "beleza"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "drive",
+      "pt": [
+        "dirigir",
+        "conduzir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "stood",
+      "pt": [
+        "ficou de pé",
+        "permaneceu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "contain",
+      "pt": [
+        "conter"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "front",
+      "pt": [
+        "frente",
+        "dianteira"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "teach",
+      "pt": [
+        "ensinar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "week",
+      "pt": [
+        "semana"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "final",
+      "pt": [
+        "final",
+        "último"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "gave",
+      "pt": [
+        "deu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "green",
+      "pt": [
+        "verde"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "oh",
+      "pt": [
+        "oh",
+        "ah"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "quick",
+      "pt": [
+        "rápido"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "develop",
+      "pt": [
+        "desenvolver"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ocean",
+      "pt": [
+        "oceano"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "warm",
+      "pt": [
+        "quente",
+        "morno",
+        "aquecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "minute",
+      "pt": [
+        "minuto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "strong",
+      "pt": [
+        "forte"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "special",
+      "pt": [
+        "especial"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mind",
+      "pt": [
+        "mente",
+        "importar-se"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "behind",
+      "pt": [
+        "atrás"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "clear",
+      "pt": [
+        "claro",
+        "limpo",
+        "limpar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tail",
+      "pt": [
+        "cauda",
+        "rabo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "produce",
+      "pt": [
+        "produzir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fact",
+      "pt": [
+        "fato"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "street",
+      "pt": [
+        "rua"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "inch",
+      "pt": [
+        "polegada"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "multiply",
+      "pt": [
+        "multiplicar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "nothing",
+      "pt": [
+        "nada"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "course",
+      "pt": [
+        "curso",
+        "rumo",
+        "percurso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "stay",
+      "pt": [
+        "ficar",
+        "permanecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wheel",
+      "pt": [
+        "roda",
+        "volante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "full",
+      "pt": [
+        "cheio",
+        "completo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "force",
+      "pt": [
+        "força",
+        "forçar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "blue",
+      "pt": [
+        "azul"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "object",
+      "pt": [
+        "objeto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "decide",
+      "pt": [
+        "decidir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "surface",
+      "pt": [
+        "superfície"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "deep",
+      "pt": [
+        "profundo",
+        "fundo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "moon",
+      "pt": [
+        "lua"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "island",
+      "pt": [
+        "ilha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "foot",
+      "pt": [
+        "pé"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "system",
+      "pt": [
+        "sistema"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "busy",
+      "pt": [
+        "ocupado",
+        "movimentado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "test",
+      "pt": [
+        "teste",
+        "prova",
+        "testar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "record",
+      "pt": [
+        "registro",
+        "gravar",
+        "recorde"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "boat",
+      "pt": [
+        "barco"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "common",
+      "pt": [
+        "comum"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "gold",
+      "pt": [
+        "ouro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "possible",
+      "pt": [
+        "possível"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "plane",
+      "pt": [
+        "avião",
+        "plano"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "instead",
+      "pt": [
+        "em vez de",
+        "ao invés"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dry",
+      "pt": [
+        "seco",
+        "secar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wonder",
+      "pt": [
+        "imaginar",
+        "perguntar-se",
+        "maravilha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "laugh",
+      "pt": [
+        "rir",
+        "risada"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "thousand",
+      "pt": [
+        "mil"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ago",
+      "pt": [
+        "atrás",
+        "há"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ran",
+      "pt": [
+        "correu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "check",
+      "pt": [
+        "verificar",
+        "checar",
+        "cheque",
+        "conta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "game",
+      "pt": [
+        "jogo",
+        "partida"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shape",
+      "pt": [
+        "forma",
+        "formato"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "equate",
+      "pt": [
+        "igualar",
+        "equiparar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hot",
+      "pt": [
+        "quente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "miss",
+      "pt": [
+        "perder",
+        "sentir falta",
+        "errar",
+        "senhorita"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "brought",
+      "pt": [
+        "trouxe"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "heat",
+      "pt": [
+        "calor",
+        "aquecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "snow",
+      "pt": [
+        "neve",
+        "nevar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tire",
+      "pt": [
+        "pneu",
+        "cansar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bring",
+      "pt": [
+        "trazer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "yes",
+      "pt": [
+        "sim"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "distant",
+      "pt": [
+        "distante",
+        "longe"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fill",
+      "pt": [
+        "encher",
+        "preencher"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "east",
+      "pt": [
+        "leste"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "paint",
+      "pt": [
+        "pintar",
+        "tinta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "language",
+      "pt": [
+        "idioma",
+        "língua",
+        "linguagem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "among",
+      "pt": [
+        "entre"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "grand",
+      "pt": [
+        "grande",
+        "grandioso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ball",
+      "pt": [
+        "bola",
+        "baile"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "yet",
+      "pt": [
+        "ainda",
+        "porém",
+        "contudo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wave",
+      "pt": [
+        "onda",
+        "acenar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "drop",
+      "pt": [
+        "gota",
+        "cair",
+        "derrubar",
+        "soltar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "heart",
+      "pt": [
+        "coração"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "present",
+      "pt": [
+        "presente",
+        "atual",
+        "apresentar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "heavy",
+      "pt": [
+        "pesado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dance",
+      "pt": [
+        "dançar",
+        "dança"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "engine",
+      "pt": [
+        "motor"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "position",
+      "pt": [
+        "posição",
+        "cargo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "arm",
+      "pt": [
+        "braço",
+        "arma"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wide",
+      "pt": [
+        "largo",
+        "amplo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sail",
+      "pt": [
+        "navegar",
+        "vela"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "material",
+      "pt": [
+        "material"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "size",
+      "pt": [
+        "tamanho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "vary",
+      "pt": [
+        "variar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "settle",
+      "pt": [
+        "resolver",
+        "estabelecer",
+        "acertar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "speak",
+      "pt": [
+        "falar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "weight",
+      "pt": [
+        "peso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "general",
+      "pt": [
+        "geral",
+        "general"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ice",
+      "pt": [
+        "gelo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "matter",
+      "pt": [
+        "assunto",
+        "matéria",
+        "importar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "circle",
+      "pt": [
+        "círculo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pair",
+      "pt": [
+        "par"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "include",
+      "pt": [
+        "incluir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "divide",
+      "pt": [
+        "dividir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "syllable",
+      "pt": [
+        "sílaba"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "felt",
+      "pt": [
+        "sentiu",
+        "feltro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "perhaps",
+      "pt": [
+        "talvez"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pick",
+      "pt": [
+        "escolher",
+        "pegar",
+        "colher"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sudden",
+      "pt": [
+        "repentino",
+        "súbito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "count",
+      "pt": [
+        "contar",
+        "contagem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "square",
+      "pt": [
+        "quadrado",
+        "praça"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "reason",
+      "pt": [
+        "razão",
+        "motivo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "length",
+      "pt": [
+        "comprimento",
+        "duração"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "represent",
+      "pt": [
+        "representar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "art",
+      "pt": [
+        "arte"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "subject",
+      "pt": [
+        "assunto",
+        "matéria",
+        "sujeito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "region",
+      "pt": [
+        "região"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "energy",
+      "pt": [
+        "energia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hunt",
+      "pt": [
+        "caçar",
+        "caça"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "probable",
+      "pt": [
+        "provável"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bed",
+      "pt": [
+        "cama"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "brother",
+      "pt": [
+        "irmão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "egg",
+      "pt": [
+        "ovo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ride",
+      "pt": [
+        "andar",
+        "passeio",
+        "carona",
+        "montar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cell",
+      "pt": [
+        "célula",
+        "cela",
+        "celular"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "believe",
+      "pt": [
+        "acreditar",
+        "crer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fraction",
+      "pt": [
+        "fração"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "forest",
+      "pt": [
+        "floresta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sit",
+      "pt": [
+        "sentar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "race",
+      "pt": [
+        "corrida",
+        "raça"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "window",
+      "pt": [
+        "janela"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "store",
+      "pt": [
+        "loja",
+        "armazenar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "summer",
+      "pt": [
+        "verão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "train",
+      "pt": [
+        "trem",
+        "treinar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sleep",
+      "pt": [
+        "dormir",
+        "sono"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "prove",
+      "pt": [
+        "provar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lone",
+      "pt": [
+        "solitário",
+        "único"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "leg",
+      "pt": [
+        "perna"
+      ],
+      "verdes": 1,
+      "amarelos": 0,
+      "proximo_turno": 8
+    },
+    {
+      "en": "exercise",
+      "pt": [
+        "exercício",
+        "exercitar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wall",
+      "pt": [
+        "parede",
+        "muro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "catch",
+      "pt": [
+        "pegar",
+        "capturar",
+        "apanhar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mount",
+      "pt": [
+        "monte",
+        "montar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wish",
+      "pt": [
+        "desejo",
+        "desejar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sky",
+      "pt": [
+        "céu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "board",
+      "pt": [
+        "quadro",
+        "tábua",
+        "prancha",
+        "embarcar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "joy",
+      "pt": [
+        "alegria"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "winter",
+      "pt": [
+        "inverno"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sat",
+      "pt": [
+        "sentou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "written",
+      "pt": [
+        "escrito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wild",
+      "pt": [
+        "selvagem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "instrument",
+      "pt": [
+        "instrumento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "kept",
+      "pt": [
+        "manteve",
+        "guardou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "glass",
+      "pt": [
+        "vidro",
+        "copo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "grass",
+      "pt": [
+        "grama",
+        "relva"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cow",
+      "pt": [
+        "vaca"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "job",
+      "pt": [
+        "emprego",
+        "trabalho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "edge",
+      "pt": [
+        "borda",
+        "beira",
+        "fio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sign",
+      "pt": [
+        "sinal",
+        "placa",
+        "assinar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "visit",
+      "pt": [
+        "visitar",
+        "visita"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "past",
+      "pt": [
+        "passado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "soft",
+      "pt": [
+        "macio",
+        "suave"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fun",
+      "pt": [
+        "diversão",
+        "divertido"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bright",
+      "pt": [
+        "brilhante",
+        "claro",
+        "inteligente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "gas",
+      "pt": [
+        "gás",
+        "gasolina"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "weather",
+      "pt": [
+        "clima",
+        "tempo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "month",
+      "pt": [
+        "mês"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "million",
+      "pt": [
+        "milhão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bear",
+      "pt": [
+        "urso",
+        "suportar",
+        "aguentar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "finish",
+      "pt": [
+        "terminar",
+        "acabar",
+        "finalizar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "happy",
+      "pt": [
+        "feliz",
+        "contente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hope",
+      "pt": [
+        "esperança",
+        "esperar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "flower",
+      "pt": [
+        "flor"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "clothe",
+      "pt": [
+        "vestir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "strange",
+      "pt": [
+        "estranho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "gone",
+      "pt": [
+        "ido",
+        "embora",
+        "sumido"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "jump",
+      "pt": [
+        "pular",
+        "saltar",
+        "pulo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "baby",
+      "pt": [
+        "bebê"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "eight",
+      "pt": [
+        "oito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "village",
+      "pt": [
+        "vila",
+        "aldeia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "meet",
+      "pt": [
+        "encontrar",
+        "conhecer",
+        "reunir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "root",
+      "pt": [
+        "raiz"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "buy",
+      "pt": [
+        "comprar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "raise",
+      "pt": [
+        "levantar",
+        "aumentar",
+        "criar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "solve",
+      "pt": [
+        "resolver"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "metal",
+      "pt": [
+        "metal"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "whether",
+      "pt": [
+        "se"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "push",
+      "pt": [
+        "empurrar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "seven",
+      "pt": [
+        "sete"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "paragraph",
+      "pt": [
+        "parágrafo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "third",
+      "pt": [
+        "terceiro",
+        "terceira"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shall",
+      "pt": [
+        "deverá",
+        "irá"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "held",
+      "pt": [
+        "segurou",
+        "realizou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hair",
+      "pt": [
+        "cabelo",
+        "pelo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "describe",
+      "pt": [
+        "descrever"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cook",
+      "pt": [
+        "cozinhar",
+        "cozinheiro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "floor",
+      "pt": [
+        "chão",
+        "andar",
+        "piso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "either",
+      "pt": [
+        "ou",
+        "qualquer um",
+        "também não"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "result",
+      "pt": [
+        "resultado",
+        "resultar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "burn",
+      "pt": [
+        "queimar",
+        "queimadura"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hill",
+      "pt": [
+        "colina",
+        "morro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "safe",
+      "pt": [
+        "seguro",
+        "cofre"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cat",
+      "pt": [
+        "gato"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "century",
+      "pt": [
+        "século"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "consider",
+      "pt": [
+        "considerar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "type",
+      "pt": [
+        "tipo",
+        "digitar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "law",
+      "pt": [
+        "lei",
+        "direito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bit",
+      "pt": [
+        "pouco",
+        "pedaço"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "coast",
+      "pt": [
+        "costa",
+        "litoral"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "copy",
+      "pt": [
+        "copiar",
+        "cópia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "phrase",
+      "pt": [
+        "frase",
+        "expressão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "silent",
+      "pt": [
+        "silencioso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tall",
+      "pt": [
+        "alto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sand",
+      "pt": [
+        "areia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "soil",
+      "pt": [
+        "solo",
+        "terra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "roll",
+      "pt": [
+        "rolar",
+        "rolo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "temperature",
+      "pt": [
+        "temperatura"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "finger",
+      "pt": [
+        "dedo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "industry",
+      "pt": [
+        "indústria"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "value",
+      "pt": [
+        "valor",
+        "valorizar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fight",
+      "pt": [
+        "lutar",
+        "luta",
+        "briga"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lie",
+      "pt": [
+        "mentir",
+        "mentira",
+        "deitar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "beat",
+      "pt": [
+        "bater",
+        "vencer",
+        "batida"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "excite",
+      "pt": [
+        "empolgar",
+        "animar",
+        "excitar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "natural",
+      "pt": [
+        "natural"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "view",
+      "pt": [
+        "vista",
+        "visão",
+        "ver"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sense",
+      "pt": [
+        "sentido",
+        "senso",
+        "sentir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ear",
+      "pt": [
+        "orelha",
+        "ouvido"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "else",
+      "pt": [
+        "outro",
+        "mais",
+        "senão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "quite",
+      "pt": [
+        "bastante",
+        "bem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "broke",
+      "pt": [
+        "quebrou",
+        "sem dinheiro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "case",
+      "pt": [
+        "caso",
+        "caixa",
+        "estojo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "middle",
+      "pt": [
+        "meio",
+        "centro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "kill",
+      "pt": [
+        "matar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "son",
+      "pt": [
+        "filho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lake",
+      "pt": [
+        "lago"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "moment",
+      "pt": [
+        "momento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "scale",
+      "pt": [
+        "escala",
+        "balança",
+        "escama"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "loud",
+      "pt": [
+        "alto",
+        "barulhento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "spring",
+      "pt": [
+        "primavera",
+        "mola",
+        "nascente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "observe",
+      "pt": [
+        "observar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "child",
+      "pt": [
+        "criança",
+        "filho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "straight",
+      "pt": [
+        "reto",
+        "direto",
+        "liso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "consonant",
+      "pt": [
+        "consoante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "nation",
+      "pt": [
+        "nação"
+      ],
+      "verdes": 1,
+      "amarelos": 0,
+      "proximo_turno": 10
+    },
+    {
+      "en": "dictionary",
+      "pt": [
+        "dicionário"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "milk",
+      "pt": [
+        "leite"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "speed",
+      "pt": [
+        "velocidade"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "method",
+      "pt": [
+        "método"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "organ",
+      "pt": [
+        "órgão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pay",
+      "pt": [
+        "pagar",
+        "pagamento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "age",
+      "pt": [
+        "idade",
+        "era"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "section",
+      "pt": [
+        "seção"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dress",
+      "pt": [
+        "vestido",
+        "vestir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cloud",
+      "pt": [
+        "nuvem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "surprise",
+      "pt": [
+        "surpresa",
+        "surpreender"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "quiet",
+      "pt": [
+        "quieto",
+        "silencioso",
+        "calmo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "stone",
+      "pt": [
+        "pedra"
+      ],
+      "verdes": 1,
+      "amarelos": 0,
+      "proximo_turno": 14
+    },
+    {
+      "en": "tiny",
+      "pt": [
+        "minúsculo",
+        "pequenino"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "climb",
+      "pt": [
+        "escalar",
+        "subir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cool",
+      "pt": [
+        "fresco",
+        "legal",
+        "bacana"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "design",
+      "pt": [
+        "design",
+        "projeto",
+        "projetar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "poor",
+      "pt": [
+        "pobre",
+        "ruim"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lot",
+      "pt": [
+        "muito",
+        "lote"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "experiment",
+      "pt": [
+        "experimento",
+        "experimentar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bottom",
+      "pt": [
+        "fundo",
+        "base",
+        "baixo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "key",
+      "pt": [
+        "chave",
+        "tecla"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "iron",
+      "pt": [
+        "ferro",
+        "passar roupa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "single",
+      "pt": [
+        "único",
+        "solteiro",
+        "simples"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "stick",
+      "pt": [
+        "graveto",
+        "bastão",
+        "grudar",
+        "colar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "flat",
+      "pt": [
+        "plano",
+        "liso",
+        "apartamento",
+        "furado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "twenty",
+      "pt": [
+        "vinte"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "skin",
+      "pt": [
+        "pele"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "smile",
+      "pt": [
+        "sorriso",
+        "sorrir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "crease",
+      "pt": [
+        "vinco",
+        "dobra",
+        "amassar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hole",
+      "pt": [
+        "buraco",
+        "furo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "trade",
+      "pt": [
+        "comércio",
+        "trocar",
+        "negociar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "melody",
+      "pt": [
+        "melodia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "trip",
+      "pt": [
+        "viagem",
+        "tropeçar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "office",
+      "pt": [
+        "escritório"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "receive",
+      "pt": [
+        "receber"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "row",
+      "pt": [
+        "fila",
+        "fileira",
+        "remar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mouth",
+      "pt": [
+        "boca"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "exact",
+      "pt": [
+        "exato"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "symbol",
+      "pt": [
+        "símbolo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "die",
+      "pt": [
+        "morrer",
+        "dado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "least",
+      "pt": [
+        "menos",
+        "mínimo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "trouble",
+      "pt": [
+        "problema",
+        "dificuldade",
+        "encrenca"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shout",
+      "pt": [
+        "gritar",
+        "grito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "except",
+      "pt": [
+        "exceto",
+        "menos"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wrote",
+      "pt": [
+        "escreveu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "seed",
+      "pt": [
+        "semente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tone",
+      "pt": [
+        "tom"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "join",
+      "pt": [
+        "juntar",
+        "unir",
+        "participar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "suggest",
+      "pt": [
+        "sugerir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "clean",
+      "pt": [
+        "limpo",
+        "limpar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "break",
+      "pt": [
+        "quebrar",
+        "pausa",
+        "intervalo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lady",
+      "pt": [
+        "senhora",
+        "dama"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "yard",
+      "pt": [
+        "quintal",
+        "jarda"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rise",
+      "pt": [
+        "subir",
+        "levantar",
+        "aumento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bad",
+      "pt": [
+        "ruim",
+        "mau",
+        "mal"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "blow",
+      "pt": [
+        "soprar",
+        "golpe"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "oil",
+      "pt": [
+        "óleo",
+        "petróleo",
+        "azeite"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "blood",
+      "pt": [
+        "sangue"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "touch",
+      "pt": [
+        "tocar",
+        "toque"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "grew",
+      "pt": [
+        "cresceu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cent",
+      "pt": [
+        "centavo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mix",
+      "pt": [
+        "misturar",
+        "mistura"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "team",
+      "pt": [
+        "equipe",
+        "time"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wire",
+      "pt": [
+        "fio",
+        "arame"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cost",
+      "pt": [
+        "custo",
+        "custar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lost",
+      "pt": [
+        "perdido",
+        "perdeu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "brown",
+      "pt": [
+        "marrom",
+        "castanho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wear",
+      "pt": [
+        "vestir",
+        "usar",
+        "desgastar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "garden",
+      "pt": [
+        "jardim"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "equal",
+      "pt": [
+        "igual"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sent",
+      "pt": [
+        "enviou",
+        "enviado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "choose",
+      "pt": [
+        "escolher"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fell",
+      "pt": [
+        "caiu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fit",
+      "pt": [
+        "caber",
+        "servir",
+        "em forma",
+        "ajustar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "flow",
+      "pt": [
+        "fluxo",
+        "fluir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fair",
+      "pt": [
+        "justo",
+        "feira",
+        "claro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bank",
+      "pt": [
+        "banco",
+        "margem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "collect",
+      "pt": [
+        "coletar",
+        "colecionar",
+        "recolher"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "save",
+      "pt": [
+        "salvar",
+        "economizar",
+        "guardar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "control",
+      "pt": [
+        "controle",
+        "controlar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "decimal",
+      "pt": [
+        "decimal"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "gentle",
+      "pt": [
+        "gentil",
+        "suave"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "woman",
+      "pt": [
+        "mulher"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "captain",
+      "pt": [
+        "capitão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "practice",
+      "pt": [
+        "prática",
+        "praticar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "separate",
+      "pt": [
+        "separar",
+        "separado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "difficult",
+      "pt": [
+        "difícil"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "doctor",
+      "pt": [
+        "médico",
+        "doutor"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "please",
+      "pt": [
+        "por favor",
+        "agradar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "protect",
+      "pt": [
+        "proteger"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "noon",
+      "pt": [
+        "meio-dia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "whose",
+      "pt": [
+        "cujo",
+        "de quem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "locate",
+      "pt": [
+        "localizar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ring",
+      "pt": [
+        "anel",
+        "tocar",
+        "tocar campainha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "character",
+      "pt": [
+        "personagem",
+        "caráter",
+        "caractere"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "insect",
+      "pt": [
+        "inseto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "caught",
+      "pt": [
+        "pegou",
+        "capturou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "period",
+      "pt": [
+        "período",
+        "ponto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "indicate",
+      "pt": [
+        "indicar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "radio",
+      "pt": [
+        "rádio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "spoke",
+      "pt": [
+        "falou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "atom",
+      "pt": [
+        "átomo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "human",
+      "pt": [
+        "humano"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "history",
+      "pt": [
+        "história"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "effect",
+      "pt": [
+        "efeito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "electric",
+      "pt": [
+        "elétrico"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "expect",
+      "pt": [
+        "esperar",
+        "aguardar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "crop",
+      "pt": [
+        "colheita",
+        "plantação",
+        "cortar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "modern",
+      "pt": [
+        "moderno"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "element",
+      "pt": [
+        "elemento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hit",
+      "pt": [
+        "bater",
+        "acertar",
+        "sucesso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "student",
+      "pt": [
+        "estudante",
+        "aluno"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "corner",
+      "pt": [
+        "canto",
+        "esquina"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "party",
+      "pt": [
+        "festa",
+        "partido"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "supply",
+      "pt": [
+        "fornecer",
+        "suprimento",
+        "estoque"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bone",
+      "pt": [
+        "osso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rail",
+      "pt": [
+        "trilho",
+        "corrimão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "imagine",
+      "pt": [
+        "imaginar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "provide",
+      "pt": [
+        "fornecer",
+        "prover"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "agree",
+      "pt": [
+        "concordar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "thus",
+      "pt": [
+        "assim",
+        "portanto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "capital",
+      "pt": [
+        "capital",
+        "maiúscula"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "chair",
+      "pt": [
+        "cadeira"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "danger",
+      "pt": [
+        "perigo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fruit",
+      "pt": [
+        "fruta",
+        "fruto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rich",
+      "pt": [
+        "rico"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "thick",
+      "pt": [
+        "grosso",
+        "espesso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "soldier",
+      "pt": [
+        "soldado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "process",
+      "pt": [
+        "processo",
+        "processar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "operate",
+      "pt": [
+        "operar",
+        "funcionar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "guess",
+      "pt": [
+        "adivinhar",
+        "achar",
+        "palpite"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "necessary",
+      "pt": [
+        "necessário"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sharp",
+      "pt": [
+        "afiado",
+        "agudo",
+        "nítido"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wing",
+      "pt": [
+        "asa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "create",
+      "pt": [
+        "criar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "neighbor",
+      "pt": [
+        "vizinho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wash",
+      "pt": [
+        "lavar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bat",
+      "pt": [
+        "morcego",
+        "taco"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rather",
+      "pt": [
+        "preferir",
+        "bastante",
+        "em vez"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "crowd",
+      "pt": [
+        "multidão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "corn",
+      "pt": [
+        "milho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "compare",
+      "pt": [
+        "comparar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "poem",
+      "pt": [
+        "poema"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "string",
+      "pt": [
+        "corda",
+        "fio",
+        "barbante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bell",
+      "pt": [
+        "sino",
+        "campainha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "depend",
+      "pt": [
+        "depender"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "meat",
+      "pt": [
+        "carne"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rub",
+      "pt": [
+        "esfregar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tube",
+      "pt": [
+        "tubo",
+        "metrô"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "famous",
+      "pt": [
+        "famoso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dollar",
+      "pt": [
+        "dólar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "stream",
+      "pt": [
+        "riacho",
+        "corrente",
+        "transmitir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fear",
+      "pt": [
+        "medo",
+        "temer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sight",
+      "pt": [
+        "visão",
+        "vista"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "thin",
+      "pt": [
+        "fino",
+        "magro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "triangle",
+      "pt": [
+        "triângulo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "planet",
+      "pt": [
+        "planeta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hurry",
+      "pt": [
+        "pressa",
+        "apressar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "chief",
+      "pt": [
+        "chefe",
+        "principal"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "colony",
+      "pt": [
+        "colônia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "clock",
+      "pt": [
+        "relógio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mine",
+      "pt": [
+        "meu",
+        "minha",
+        "mina"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tie",
+      "pt": [
+        "gravata",
+        "amarrar",
+        "empate"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "enter",
+      "pt": [
+        "entrar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "major",
+      "pt": [
+        "principal",
+        "maior",
+        "major"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fresh",
+      "pt": [
+        "fresco",
+        "novo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "search",
+      "pt": [
+        "procurar",
+        "buscar",
+        "pesquisa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "send",
+      "pt": [
+        "enviar",
+        "mandar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "yellow",
+      "pt": [
+        "amarelo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "gun",
+      "pt": [
+        "arma",
+        "pistola"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "allow",
+      "pt": [
+        "permitir",
+        "deixar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "print",
+      "pt": [
+        "imprimir",
+        "impressão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dead",
+      "pt": [
+        "morto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "spot",
+      "pt": [
+        "ponto",
+        "local",
+        "mancha",
+        "avistar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "desert",
+      "pt": [
+        "deserto",
+        "abandonar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "suit",
+      "pt": [
+        "terno",
+        "traje",
+        "servir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "current",
+      "pt": [
+        "atual",
+        "corrente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "lift",
+      "pt": [
+        "levantar",
+        "elevador"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rose",
+      "pt": [
+        "rosa",
+        "subiu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "continue",
+      "pt": [
+        "continuar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "block",
+      "pt": [
+        "bloco",
+        "quarteirão",
+        "bloquear"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "chart",
+      "pt": [
+        "gráfico",
+        "tabela"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hat",
+      "pt": [
+        "chapéu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sell",
+      "pt": [
+        "vender"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "success",
+      "pt": [
+        "sucesso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "company",
+      "pt": [
+        "empresa",
+        "companhia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "subtract",
+      "pt": [
+        "subtrair"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "event",
+      "pt": [
+        "evento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "particular",
+      "pt": [
+        "particular",
+        "específico"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "deal",
+      "pt": [
+        "acordo",
+        "negócio",
+        "lidar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "swim",
+      "pt": [
+        "nadar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "term",
+      "pt": [
+        "termo",
+        "prazo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "opposite",
+      "pt": [
+        "oposto",
+        "contrário"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wife",
+      "pt": [
+        "esposa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shoe",
+      "pt": [
+        "sapato"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shoulder",
+      "pt": [
+        "ombro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "spread",
+      "pt": [
+        "espalhar",
+        "propagar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "arrange",
+      "pt": [
+        "organizar",
+        "arrumar",
+        "combinar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "camp",
+      "pt": [
+        "acampamento",
+        "acampar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "invent",
+      "pt": [
+        "inventar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cotton",
+      "pt": [
+        "algodão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "born",
+      "pt": [
+        "nascido"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "determine",
+      "pt": [
+        "determinar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "quart",
+      "pt": [
+        "quarto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "nine",
+      "pt": [
+        "nove"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "truck",
+      "pt": [
+        "caminhão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "noise",
+      "pt": [
+        "barulho",
+        "ruído"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "level",
+      "pt": [
+        "nível"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "chance",
+      "pt": [
+        "chance",
+        "oportunidade",
+        "acaso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "gather",
+      "pt": [
+        "reunir",
+        "juntar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shop",
+      "pt": [
+        "loja",
+        "comprar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "stretch",
+      "pt": [
+        "esticar",
+        "alongar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "throw",
+      "pt": [
+        "jogar",
+        "lançar",
+        "arremessar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shine",
+      "pt": [
+        "brilhar",
+        "brilho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "property",
+      "pt": [
+        "propriedade"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "column",
+      "pt": [
+        "coluna"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "molecule",
+      "pt": [
+        "molécula"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "select",
+      "pt": [
+        "selecionar",
+        "escolher"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "wrong",
+      "pt": [
+        "errado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "gray",
+      "pt": [
+        "cinza"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "repeat",
+      "pt": [
+        "repetir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "require",
+      "pt": [
+        "exigir",
+        "requerer",
+        "precisar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "broad",
+      "pt": [
+        "amplo",
+        "largo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "prepare",
+      "pt": [
+        "preparar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "salt",
+      "pt": [
+        "sal"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "nose",
+      "pt": [
+        "nariz"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "plural",
+      "pt": [
+        "plural"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "anger",
+      "pt": [
+        "raiva",
+        "ira"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "claim",
+      "pt": [
+        "afirmar",
+        "reivindicar",
+        "alegar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "continent",
+      "pt": [
+        "continente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "oxygen",
+      "pt": [
+        "oxigênio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sugar",
+      "pt": [
+        "açúcar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "death",
+      "pt": [
+        "morte"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pretty",
+      "pt": [
+        "bonito",
+        "bonita",
+        "bem",
+        "bastante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "skill",
+      "pt": [
+        "habilidade",
+        "competência"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "women",
+      "pt": [
+        "mulheres"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "season",
+      "pt": [
+        "estação",
+        "temporada",
+        "temperar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "solution",
+      "pt": [
+        "solução"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "magnet",
+      "pt": [
+        "ímã"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "silver",
+      "pt": [
+        "prata"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "thank",
+      "pt": [
+        "agradecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "branch",
+      "pt": [
+        "galho",
+        "ramo",
+        "filial"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "match",
+      "pt": [
+        "combinar",
+        "partida",
+        "fósforo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "suffix",
+      "pt": [
+        "sufixo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "especially",
+      "pt": [
+        "especialmente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fig",
+      "pt": [
+        "figo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "afraid",
+      "pt": [
+        "com medo",
+        "assustado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "huge",
+      "pt": [
+        "enorme",
+        "gigante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sister",
+      "pt": [
+        "irmã"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "steel",
+      "pt": [
+        "aço"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "discuss",
+      "pt": [
+        "discutir",
+        "debater"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "forward",
+      "pt": [
+        "adiante",
+        "para frente",
+        "encaminhar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "similar",
+      "pt": [
+        "semelhante",
+        "parecido",
+        "similar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "guide",
+      "pt": [
+        "guia",
+        "guiar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "experience",
+      "pt": [
+        "experiência",
+        "vivenciar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "score",
+      "pt": [
+        "pontuação",
+        "placar",
+        "marcar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "apple",
+      "pt": [
+        "maçã"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bought",
+      "pt": [
+        "comprou",
+        "comprado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "led",
+      "pt": [
+        "liderou",
+        "levou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "pitch",
+      "pt": [
+        "tom",
+        "arremesso",
+        "campo",
+        "apresentação"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "coat",
+      "pt": [
+        "casaco",
+        "camada"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mass",
+      "pt": [
+        "massa",
+        "missa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "card",
+      "pt": [
+        "cartão",
+        "carta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "band",
+      "pt": [
+        "banda",
+        "faixa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "rope",
+      "pt": [
+        "corda"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "slip",
+      "pt": [
+        "escorregar",
+        "deslizar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "win",
+      "pt": [
+        "vencer",
+        "ganhar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dream",
+      "pt": [
+        "sonho",
+        "sonhar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "evening",
+      "pt": [
+        "noite",
+        "fim de tarde"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "condition",
+      "pt": [
+        "condição",
+        "estado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "feed",
+      "pt": [
+        "alimentar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tool",
+      "pt": [
+        "ferramenta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "total",
+      "pt": [
+        "total"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "basic",
+      "pt": [
+        "básico"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "smell",
+      "pt": [
+        "cheiro",
+        "cheirar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "valley",
+      "pt": [
+        "vale"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "nor",
+      "pt": [
+        "nem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "double",
+      "pt": [
+        "dobro",
+        "duplo",
+        "dobrar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "seat",
+      "pt": [
+        "assento",
+        "banco"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "arrive",
+      "pt": [
+        "chegar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "master",
+      "pt": [
+        "mestre",
+        "dominar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "track",
+      "pt": [
+        "trilha",
+        "pista",
+        "faixa",
+        "rastrear"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "parent",
+      "pt": [
+        "pai",
+        "mãe",
+        "responsável"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shore",
+      "pt": [
+        "praia",
+        "margem",
+        "costa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "division",
+      "pt": [
+        "divisão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sheet",
+      "pt": [
+        "folha",
+        "lençol",
+        "planilha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "substance",
+      "pt": [
+        "substância"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "favor",
+      "pt": [
+        "favor",
+        "favorecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "connect",
+      "pt": [
+        "conectar",
+        "ligar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "post",
+      "pt": [
+        "publicar",
+        "poste",
+        "correio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "spend",
+      "pt": [
+        "gastar",
+        "passar tempo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "chord",
+      "pt": [
+        "acorde"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fat",
+      "pt": [
+        "gordo",
+        "gordura"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "glad",
+      "pt": [
+        "feliz",
+        "contente",
+        "alegre"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "original",
+      "pt": [
+        "original"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "share",
+      "pt": [
+        "compartilhar",
+        "dividir",
+        "ação"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "station",
+      "pt": [
+        "estação",
+        "posto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dad",
+      "pt": [
+        "pai",
+        "papai"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bread",
+      "pt": [
+        "pão"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "charge",
+      "pt": [
+        "cobrar",
+        "carregar",
+        "carga",
+        "acusação"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "proper",
+      "pt": [
+        "adequado",
+        "apropriado",
+        "correto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "bar",
+      "pt": [
+        "bar",
+        "barra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "offer",
+      "pt": [
+        "oferecer",
+        "oferta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "segment",
+      "pt": [
+        "segmento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "slave",
+      "pt": [
+        "escravo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "duck",
+      "pt": [
+        "pato",
+        "abaixar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "instant",
+      "pt": [
+        "instante",
+        "instantâneo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "market",
+      "pt": [
+        "mercado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "degree",
+      "pt": [
+        "grau",
+        "diploma"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "populate",
+      "pt": [
+        "povoar",
+        "preencher"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "chick",
+      "pt": [
+        "pintinho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "dear",
+      "pt": [
+        "querido",
+        "caro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "enemy",
+      "pt": [
+        "inimigo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "reply",
+      "pt": [
+        "responder",
+        "resposta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "drink",
+      "pt": [
+        "beber",
+        "bebida"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "occur",
+      "pt": [
+        "ocorrer",
+        "acontecer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "support",
+      "pt": [
+        "apoiar",
+        "suporte",
+        "apoio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "speech",
+      "pt": [
+        "discurso",
+        "fala"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "nature",
+      "pt": [
+        "natureza"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "range",
+      "pt": [
+        "alcance",
+        "faixa",
+        "variedade"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "steam",
+      "pt": [
+        "vapor"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "motion",
+      "pt": [
+        "movimento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "path",
+      "pt": [
+        "caminho",
+        "trilha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "liquid",
+      "pt": [
+        "líquido"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "log",
+      "pt": [
+        "registro",
+        "tronco",
+        "entrar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "meant",
+      "pt": [
+        "significou",
+        "quis dizer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "quotient",
+      "pt": [
+        "quociente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "teeth",
+      "pt": [
+        "dentes"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "shell",
+      "pt": [
+        "concha",
+        "casca"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "neck",
+      "pt": [
+        "pescoço"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "ask",
+      "pt": [
+        "perguntar",
+        "pedir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "answer",
+      "pt": [
+        "responder",
+        "resposta"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "read",
+      "pt": [
+        "ler"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "write",
+      "pt": [
+        "escrever"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "run",
+      "pt": [
+        "correr",
+        "executar",
+        "administrar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "eat",
+      "pt": [
+        "comer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "watch",
+      "pt": [
+        "assistir",
+        "relógio",
+        "observar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "play",
+      "pt": [
+        "jogar",
+        "brincar",
+        "tocar",
+        "peça"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "live",
+      "pt": [
+        "viver",
+        "morar",
+        "ao vivo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "move",
+      "pt": [
+        "mover",
+        "mudar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "try",
+      "pt": [
+        "tentar",
+        "experimentar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "call",
+      "pt": [
+        "chamar",
+        "ligar",
+        "ligação"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "keep",
+      "pt": [
+        "manter",
+        "guardar",
+        "continuar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "let",
+      "pt": [
+        "deixar",
+        "permitir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "put",
+      "pt": [
+        "colocar",
+        "pôr"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mean",
+      "pt": [
+        "significar",
+        "querer dizer",
+        "maldoso",
+        "média"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "turn",
+      "pt": [
+        "virar",
+        "vez",
+        "ligar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "start",
+      "pt": [
+        "começar",
+        "iniciar",
+        "início"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "show",
+      "pt": [
+        "mostrar",
+        "exibir",
+        "espetáculo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hear",
+      "pt": [
+        "ouvir",
+        "escutar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "help",
+      "pt": [
+        "ajudar",
+        "ajuda",
+        "socorro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tell",
+      "pt": [
+        "contar",
+        "dizer"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "set",
+      "pt": [
+        "definir",
+        "conjunto",
+        "colocar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "learn",
+      "pt": [
+        "aprender"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "change",
+      "pt": [
+        "mudar",
+        "trocar",
+        "troco",
+        "mudança"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "stop",
+      "pt": [
+        "parar",
+        "parada"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "follow",
+      "pt": [
+        "seguir",
+        "acompanhar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "stand",
+      "pt": [
+        "ficar de pé",
+        "suportar",
+        "estande"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "own",
+      "pt": [
+        "próprio",
+        "possuir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "page",
+      "pt": [
+        "página"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "should",
+      "pt": [
+        "deveria"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "country",
+      "pt": [
+        "país",
+        "campo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "found",
+      "pt": [
+        "encontrou",
+        "fundar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 20
+    },
+    {
+      "en": "school",
+      "pt": [
+        "escola"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "grow",
+      "pt": [
+        "crescer",
+        "cultivar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "study",
+      "pt": [
+        "estudar",
+        "estudo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "still",
+      "pt": [
+        "ainda",
+        "parado",
+        "calmo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "plant",
+      "pt": [
+        "planta",
+        "plantar",
+        "fábrica"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cover",
+      "pt": [
+        "cobrir",
+        "capa",
+        "cobertura"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "food",
+      "pt": [
+        "comida",
+        "alimento"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sun",
+      "pt": [
+        "sol"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "four",
+      "pt": [
+        "quatro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "thought",
+      "pt": [
+        "pensamento",
+        "pensou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "eye",
+      "pt": [
+        "olho"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "never",
+      "pt": [
+        "nunca",
+        "jamais"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "last",
+      "pt": [
+        "último",
+        "passado",
+        "durar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "city",
+      "pt": [
+        "cidade"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "tree",
+      "pt": [
+        "árvore"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cross",
+      "pt": [
+        "atravessar",
+        "cruz"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "farm",
+      "pt": [
+        "fazenda"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hard",
+      "pt": [
+        "difícil",
+        "duro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "might",
+      "pt": [
+        "pode",
+        "poderia",
+        "força"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "story",
+      "pt": [
+        "história",
+        "andar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "saw",
+      "pt": [
+        "viu",
+        "serra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "far",
+      "pt": [
+        "longe",
+        "distante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sea",
+      "pt": [
+        "mar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "draw",
+      "pt": [
+        "desenhar",
+        "empate",
+        "puxar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "left",
+      "pt": [
+        "esquerda",
+        "saiu",
+        "restou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "late",
+      "pt": [
+        "tarde",
+        "atrasado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "while",
+      "pt": [
+        "enquanto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "press",
+      "pt": [
+        "pressionar",
+        "apertar",
+        "imprensa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "close",
+      "pt": [
+        "fechar",
+        "perto",
+        "próximo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "night",
+      "pt": [
+        "noite"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "important",
+      "pt": [
+        "importante"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "side",
+      "pt": [
+        "lado"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "without",
+      "pt": [
+        "sem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "almost",
+      "pt": [
+        "quase"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sometimes",
+      "pt": [
+        "às vezes"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mountain",
+      "pt": [
+        "montanha"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "cut",
+      "pt": [
+        "cortar",
+        "corte"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "head",
+      "pt": [
+        "cabeça",
+        "chefe",
+        "ir em direção"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "under",
+      "pt": [
+        "embaixo",
+        "sob"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "home",
+      "pt": [
+        "casa",
+        "lar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "house",
+      "pt": [
+        "casa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "world",
+      "pt": [
+        "mundo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "friend",
+      "pt": [
+        "amigo",
+        "amiga"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "father",
+      "pt": [
+        "pai"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "mother",
+      "pt": [
+        "mãe"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "man",
+      "pt": [
+        "homem"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "men",
+      "pt": [
+        "homens"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "boy",
+      "pt": [
+        "menino",
+        "garoto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "name",
+      "pt": [
+        "nome",
+        "nomear"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "number",
+      "pt": [
+        "número"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "water",
+      "pt": [
+        "água"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "word",
+      "pt": [
+        "palavra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "part",
+      "pt": [
+        "parte"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sound",
+      "pt": [
+        "som",
+        "soar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sentence",
+      "pt": [
+        "frase",
+        "sentença"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "three",
+      "pt": [
+        "três"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "small",
+      "pt": [
+        "pequeno"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "end",
+      "pt": [
+        "fim",
+        "final",
+        "terminar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "different",
+      "pt": [
+        "diferente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "picture",
+      "pt": [
+        "foto",
+        "imagem",
+        "quadro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "again",
+      "pt": [
+        "novamente",
+        "de novo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "animal",
+      "pt": [
+        "animal"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "point",
+      "pt": [
+        "ponto",
+        "apontar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "earth",
+      "pt": [
+        "terra",
+        "planeta terra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "near",
+      "pt": [
+        "perto",
+        "próximo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "build",
+      "pt": [
+        "construir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "self",
+      "pt": [
+        "próprio",
+        "si mesmo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "light",
+      "pt": [
+        "luz",
+        "leve",
+        "claro",
+        "acender"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "kind",
+      "pt": [
+        "tipo",
+        "gentil",
+        "bondoso"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "off",
+      "pt": [
+        "desligado",
+        "fora"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "air",
+      "pt": [
+        "ar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "away",
+      "pt": [
+        "longe",
+        "embora"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "line",
+      "pt": [
+        "linha",
+        "fila"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "right",
+      "pt": [
+        "direita",
+        "certo",
+        "direito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "too",
+      "pt": [
+        "também",
+        "demais"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "same",
+      "pt": [
+        "mesmo",
+        "igual"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "big",
+      "pt": [
+        "grande"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "here",
+      "pt": [
+        "aqui"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "must",
+      "pt": [
+        "dever",
+        "precisar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "why",
+      "pt": [
+        "por que",
+        "porque"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "went",
+      "pt": [
+        "foi"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "old",
+      "pt": [
+        "velho",
+        "antigo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "little",
+      "pt": [
+        "pequeno",
+        "pouco"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "very",
+      "pt": [
+        "muito"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "through",
+      "pt": [
+        "através",
+        "por meio de"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "much",
+      "pt": [
+        "muito"
+      ],
+      "verdes": 1,
+      "amarelos": 0,
+      "proximo_turno": 15
+    },
+    {
+      "en": "before",
+      "pt": [
+        "antes"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "around",
+      "pt": [
+        "ao redor",
+        "em volta",
+        "por volta de"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "another",
+      "pt": [
+        "outro",
+        "outra"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "came",
+      "pt": [
+        "veio"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "every",
+      "pt": [
+        "todo",
+        "cada"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "add",
+      "pt": [
+        "adicionar",
+        "somar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "land",
+      "pt": [
+        "terra",
+        "terreno",
+        "pousar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "such",
+      "pt": [
+        "tal",
+        "tais"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "act",
+      "pt": [
+        "agir",
+        "ato",
+        "atuar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "spell",
+      "pt": [
+        "soletrar",
+        "feitiço"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "america",
+      "pt": [
+        "américa"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "below",
+      "pt": [
+        "abaixo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "state",
+      "pt": [
+        "estado",
+        "afirmar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "got",
+      "pt": [
+        "conseguiu",
+        "pegou",
+        "ficou"
+      ],
+      "verdes": 0,
+      "amarelos": 3,
+      "proximo_turno": 21
+    },
+    {
+      "en": "began",
+      "pt": [
+        "começou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "took",
+      "pt": [
+        "pegou",
+        "levou",
+        "tomou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "carry",
+      "pt": [
+        "carregar",
+        "levar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "once",
+      "pt": [
+        "uma vez",
+        "assim que"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "later",
+      "pt": [
+        "depois",
+        "mais tarde"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "idea",
+      "pt": [
+        "ideia"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "face",
+      "pt": [
+        "rosto",
+        "face",
+        "enfrentar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "being",
+      "pt": [
+        "sendo",
+        "ser"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "color",
+      "pt": [
+        "cor",
+        "colorir"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "fish",
+      "pt": [
+        "peixe",
+        "pescar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "horse",
+      "pt": [
+        "cavalo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "birds",
+      "pt": [
+        "pássaros"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "room",
+      "pt": [
+        "quarto",
+        "sala",
+        "espaço"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "usually",
+      "pt": [
+        "geralmente",
+        "normalmente"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "didn't",
+      "pt": [
+        "não"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "friends",
+      "pt": [
+        "amigos"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "easy",
+      "pt": [
+        "fácil"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "sure",
+      "pt": [
+        "certeza",
+        "seguro",
+        "claro"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "become",
+      "pt": [
+        "tornar-se",
+        "ficar"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "across",
+      "pt": [
+        "através",
+        "do outro lado"
+      ],
+      "verdes": 0,
+      "amarelos": 2,
+      "proximo_turno": 20
+    },
+    {
+      "en": "today",
+      "pt": [
+        "hoje"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "however",
+      "pt": [
+        "no entanto",
+        "porém",
+        "contudo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "low",
+      "pt": [
+        "baixo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "hours",
+      "pt": [
+        "horas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "products",
+      "pt": [
+        "produtos"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "happened",
+      "pt": [
+        "aconteceu"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "waves",
+      "pt": [
+        "ondas"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "reached",
+      "pt": [
+        "alcançou",
+        "chegou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "covered",
+      "pt": [
+        "coberto"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "himself",
+      "pt": [
+        "ele mesmo",
+        "a si mesmo"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    },
+    {
+      "en": "passed",
+      "pt": [
+        "passou"
+      ],
+      "verdes": 0,
+      "amarelos": 0,
+      "proximo_turno": 0
+    }
+  ]
+}

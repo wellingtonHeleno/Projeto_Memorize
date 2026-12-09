@@ -1,0 +1,213 @@
+import { Component, OnInit, inject, ViewChild, ElementRef } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
+import { FlashcardService } from './services/flashcard.service';
+import { FlashcardItem, UserStatus } from './models/flashcard.models';
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [CommonModule, FormsModule],
+  templateUrl: './app.html',
+  styleUrl: './app.css',
+})
+export class AppComponent implements OnInit {
+  private api = inject(FlashcardService);
+
+  @ViewChild('respInput') respInput?: ElementRef<HTMLInputElement>;
+
+  autenticado = false;
+  authUser = '';
+  authPass = '';
+  authErro = '';
+
+  status: UserStatus | null = null;
+  cardAtual: FlashcardItem | null = null;
+  resposta = '';
+  aguardandoProximo = false;
+  feedbackMsg = '';
+  feedbackTipo: '' | 'ok' | 'erro' = '';
+
+  modalAberto = false;
+  novoEn = '';
+  novoPt = '';
+
+  get textoModo(): string {
+    if (!this.status || this.status.total === 0) return 'NENHUMA PALAVRA CARREGADA';
+    if (this.status.todas_aprendidas) return 'TODAS APRENDIDAS — MODO REVISÃO GERAL';
+    return 'MODO APRENDIZADO';
+  }
+
+  get pontosTexto(): string {
+    if (!this.cardAtual) {
+      return this.autenticado ? "Clique em 'Importar JSON' acima" : '';
+    }
+    const { verdes, amarelos } = this.cardAtual;
+    if (amarelos > 0) {
+      const bolinhas = '● '.repeat(Math.min(amarelos, 10)).trim();
+      const extra = amarelos > 10 ? ` +${amarelos - 10}` : '';
+      const sufixo = amarelos > 1 ? 's' : '';
+      return `${bolinhas}${extra} (${amarelos} amarelo${sufixo})`;
+    }
+    const cheias = '●'.repeat(verdes);
+    const vazias = '○'.repeat(10 - verdes);
+    return `${cheias}${vazias}  (${verdes}/10)`;
+  }
+
+  ngOnInit(): void {
+    this.api.me().subscribe({
+      next: (res) => {
+        this.status = res.status;
+        this.autenticado = true;
+        this.carregarProximo();
+      },
+      error: () => {
+        this.autenticado = false;
+      },
+    });
+  }
+
+  autenticar(acao: 'login' | 'register'): void {
+    this.authErro = '';
+    const req$ =
+      acao === 'login'
+        ? this.api.login(this.authUser, this.authPass)
+        : this.api.register(this.authUser, this.authPass);
+
+    req$.subscribe({
+      next: (res) => {
+        this.status = res.status;
+        this.authPass = '';
+        this.autenticado = true;
+        this.carregarProximo();
+      },
+      error: (err) => {
+        this.authErro = err?.error?.detail || 'Erro ao autenticar.';
+      },
+    });
+  }
+
+  sair(): void {
+    this.api.logout().subscribe({
+      next: () => {
+        this.autenticado = false;
+        this.cardAtual = null;
+        this.status = null;
+      },
+    });
+  }
+
+  carregarProximo(): void {
+    this.api.proximo().subscribe({
+      next: (res) => {
+        this.status = res.status;
+        this.cardAtual = res.card;
+        this.aguardandoProximo = false;
+        this.resposta = '';
+        this.feedbackMsg = '';
+        this.feedbackTipo = '';
+        setTimeout(() => this.respInput?.nativeElement.focus(), 0);
+      },
+      error: (err) => {
+        if (err?.status === 401) this.autenticado = false;
+      },
+    });
+  }
+
+  processarAcao(): void {
+    if (!this.cardAtual) return;
+    if (this.aguardandoProximo) {
+      this.carregarProximo();
+      return;
+    }
+
+    this.api.responder(this.cardAtual.en, this.resposta).subscribe({
+      next: (res) => {
+        this.cardAtual = {
+          ...this.cardAtual!,
+          verdes: res.verdes,
+          amarelos: res.amarelos,
+        };
+        this.status = res.status;
+
+        const trads = res.traducoes.join(', ');
+        if (res.acertou) {
+          this.feedbackMsg = res.exato
+            ? `Correto! (${trads})`
+            : `Correto (aproximado)! Tradução: ${res.alvo}`;
+          this.feedbackTipo = 'ok';
+        } else {
+          this.feedbackMsg = `Errado! Tradução esperada: ${trads}`;
+          this.feedbackTipo = 'erro';
+        }
+        this.aguardandoProximo = true;
+      },
+      error: (err) => {
+        if (err?.status === 401) this.autenticado = false;
+      },
+    });
+  }
+
+  falarPalavra(): void {
+    if (!this.cardAtual || !('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(this.cardAtual.en);
+    utter.lang = 'en-US';
+    window.speechSynthesis.speak(utter);
+  }
+
+  onFileSelected(event: Event): void {
+    const input = event.target as HTMLInputElement;
+    if (!input.files?.length) return;
+    const arquivo = input.files[0];
+
+    this.api.importarJson(arquivo).subscribe({
+      next: (res) => {
+        this.status = res.status;
+        input.value = '';
+        alert(
+          `Importação concluída!\nNovas: ${res.adicionadas}\nJá existentes: ${res.ignoradas}`
+        );
+        if (!this.cardAtual) this.carregarProximo();
+      },
+      error: (err) => {
+        input.value = '';
+        alert('Erro ao importar: ' + (err?.error?.detail || 'arquivo inválido'));
+      },
+    });
+  }
+
+  abrirModal(): void {
+    this.novoEn = '';
+    this.novoPt = '';
+    this.modalAberto = true;
+  }
+
+  fecharModal(): void {
+    this.modalAberto = false;
+  }
+
+  salvarNovaPalavra(): void {
+    const en = this.novoEn.trim();
+    const pt = this.novoPt
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
+
+    if (!en || !pt.length) {
+      alert('Preencha a palavra e pelo menos uma tradução.');
+      return;
+    }
+
+    this.api.adicionarPalavra(en, pt).subscribe({
+      next: (res) => {
+        this.status = res.status;
+        this.fecharModal();
+        if (!this.cardAtual) this.carregarProximo();
+      },
+      error: (err) => {
+        alert('Erro: ' + (err?.error?.detail || 'não foi possível salvar'));
+      },
+    });
+  }
+}

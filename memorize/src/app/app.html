@@ -1,0 +1,146 @@
+<div class="container">
+  <!-- Tela de Login / Cadastro -->
+  <div *ngIf="!autenticado" class="card auth-card">
+    <h2>Memorização de Inglês</h2>
+
+    <label for="authUser">Usuário</label>
+    <input
+      id="authUser"
+      type="text"
+      [(ngModel)]="authUser"
+      placeholder="ex: wellington"
+      autocomplete="username"
+    />
+
+    <label for="authPass">Senha</label>
+    <input
+      id="authPass"
+      type="password"
+      [(ngModel)]="authPass"
+      placeholder="mínimo 4 caracteres"
+      autocomplete="current-password"
+      (keydown.enter)="autenticar('login')"
+    />
+
+    <div class="auth-btns">
+      <button class="btn-blue-solid" (click)="autenticar('login')">Entrar</button>
+      <button class="btn-sec" (click)="autenticar('register')">Criar conta</button>
+    </div>
+
+    <div class="auth-erro">{{ authErro }}</div>
+  </div>
+
+  <!-- Tela Principal -->
+  <div *ngIf="autenticado">
+    <div class="topbar">
+      <div class="status" *ngIf="status">
+        {{ status.username }} | Aprendidas: {{ status.aprendidas }}/{{ status.total }} | Turno: {{ status.turno }}
+      </div>
+
+      <div class="actions">
+        <input
+          #fileInput
+          type="file"
+          accept=".json"
+          hidden
+          (change)="onFileSelected($event)"
+        />
+        <button class="btn-sec blue" (click)="fileInput.click()">Importar JSON</button>
+        <button class="btn-sec" (click)="abrirModal()">+ Palavra</button>
+        <button class="btn-sec red" (click)="sair()">Sair</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div
+        class="modo"
+        [style.color]="
+          !status || status.total === 0
+            ? 'var(--red)'
+            : status.todas_aprendidas
+              ? 'var(--green)'
+              : 'var(--blue)'
+        "
+      >
+        {{ textoModo }}
+      </div>
+
+      <div class="palavra-row">
+        <h1 class="palavra">{{ cardAtual ? cardAtual.en : 'Importe um JSON' }}</h1>
+        <button
+          *ngIf="cardAtual"
+          class="btn-audio"
+          title="Ouvir pronúncia"
+          (click)="falarPalavra()"
+        >
+          🔊
+        </button>
+      </div>
+
+      <div
+        class="pontos"
+        [class.verde]="cardAtual && cardAtual.amarelos === 0"
+        [class.amarelo]="cardAtual && cardAtual.amarelos > 0"
+      >
+        {{ pontosTexto }}
+      </div>
+
+      <input
+        #respInput
+        type="text"
+        class="input-resp"
+        [(ngModel)]="resposta"
+        [disabled]="!cardAtual || aguardandoProximo"
+        placeholder="Digite a tradução em português..."
+        autocomplete="off"
+        (keydown.enter)="processarAcao()"
+      />
+
+      <button
+        class="btn-primary"
+        [class.proximo]="aguardandoProximo"
+        [disabled]="!cardAtual"
+        (click)="processarAcao()"
+      >
+        {{ aguardandoProximo ? 'Próxima (Enter)' : 'Verificar' }}
+      </button>
+
+      <div
+        class="feedback"
+        [class.ok]="feedbackTipo === 'ok'"
+        [class.erro]="feedbackTipo === 'erro'"
+      >
+        {{ feedbackMsg }}
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Adicionar Palavra -->
+  <div class="modal-bg" [class.aberto]="modalAberto">
+    <div class="modal">
+      <h3>Adicionar Palavra</h3>
+
+      <label for="novoEn">Palavra em inglês</label>
+      <input
+        id="novoEn"
+        type="text"
+        [(ngModel)]="novoEn"
+        placeholder="ex: knowledge"
+      />
+
+      <label for="novoPt">Traduções (separe por vírgula)</label>
+      <input
+        id="novoPt"
+        type="text"
+        [(ngModel)]="novoPt"
+        placeholder="ex: conhecimento, saber"
+        (keydown.enter)="salvarNovaPalavra()"
+      />
+
+      <div class="modal-actions">
+        <button class="btn-sec" (click)="fecharModal()">Cancelar</button>
+        <button class="btn-green-solid" (click)="salvarNovaPalavra()">Salvar</button>
+      </div>
+    </div>
+  </div>
+</div>
