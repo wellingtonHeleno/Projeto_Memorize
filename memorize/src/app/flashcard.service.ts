@@ -12,7 +12,7 @@ import {
 export class FlashcardService {
   private http = inject(HttpClient);
   // Em dev com proxy ou mesmo domínio via Nginx, pode usar '/api' ou 'http://localhost:8000/api'
-  private apiUrl = '/api_memorize';
+  private apiUrl = '/api-memorize';
 
   private opts = { withCredentials: true };
 
