@@ -15,6 +15,7 @@ export class AppComponent implements OnInit {
   private api = inject(FlashcardService);
 
   @ViewChild('respInput') respInput?: ElementRef<HTMLInputElement>;
+  @ViewChild('btnAcao') btnAcao?: ElementRef<HTMLButtonElement>;
 
   autenticado = false;
   authUser = '';
@@ -56,7 +57,7 @@ export class AppComponent implements OnInit {
 
   ngOnInit(): void {
     this.api.me().subscribe({
-      next: (res) => {
+      next: (res: { status: UserStatus }) => {
         this.status = res.status;
         this.autenticado = true;
         this.carregarProximo();
@@ -75,13 +76,13 @@ export class AppComponent implements OnInit {
         : this.api.register(this.authUser, this.authPass);
 
     req$.subscribe({
-      next: (res) => {
+      next: (res: { ok: boolean; status: UserStatus }) => {
         this.status = res.status;
         this.authPass = '';
         this.autenticado = true;
         this.carregarProximo();
       },
-      error: (err) => {
+      error: (err: { error?: { detail?: string } }) => {
         this.authErro = err?.error?.detail || 'Erro ao autenticar.';
       },
     });
@@ -99,30 +100,50 @@ export class AppComponent implements OnInit {
 
   carregarProximo(): void {
     this.api.proximo().subscribe({
-      next: (res) => {
+      next: (res: { status: UserStatus; card: FlashcardItem | null }) => {
         this.status = res.status;
         this.cardAtual = res.card;
         this.aguardandoProximo = false;
         this.resposta = '';
         this.feedbackMsg = '';
         this.feedbackTipo = '';
-        setTimeout(() => this.respInput?.nativeElement.focus(), 0);
+        setTimeout(() => {
+          this.respInput?.nativeElement.focus();
+        }, 20);
       },
-      error: (err) => {
+      error: (err: { status?: number }) => {
         if (err?.status === 401) this.autenticado = false;
       },
     });
   }
 
+  onEnterInput(event: Event): void {
+    event.preventDefault();
+    event.stopPropagation();
+    if (!this.cardAtual || this.aguardandoProximo) return;
+    if (!this.resposta.trim()) return;
+    this.processarAcao();
+  }
+
   processarAcao(): void {
     if (!this.cardAtual) return;
+
     if (this.aguardandoProximo) {
+      this.btnAcao?.nativeElement.blur();
       this.carregarProximo();
       return;
     }
 
     this.api.responder(this.cardAtual.en, this.resposta).subscribe({
-      next: (res) => {
+      next: (res: {
+        acertou: boolean;
+        exato: boolean;
+        alvo: string;
+        traducoes: string[];
+        verdes: number;
+        amarelos: number;
+        status: UserStatus;
+      }) => {
         this.cardAtual = {
           ...this.cardAtual!,
           verdes: res.verdes,
@@ -142,7 +163,7 @@ export class AppComponent implements OnInit {
         }
         this.aguardandoProximo = true;
       },
-      error: (err) => {
+      error: (err: { status?: number }) => {
         if (err?.status === 401) this.autenticado = false;
       },
     });
@@ -162,7 +183,7 @@ export class AppComponent implements OnInit {
     const arquivo = input.files[0];
 
     this.api.importarJson(arquivo).subscribe({
-      next: (res) => {
+      next: (res: { adicionadas: number; ignoradas: number; status: UserStatus }) => {
         this.status = res.status;
         input.value = '';
         alert(
@@ -170,7 +191,7 @@ export class AppComponent implements OnInit {
         );
         if (!this.cardAtual) this.carregarProximo();
       },
-      error: (err) => {
+      error: (err: { error?: { detail?: string } }) => {
         input.value = '';
         alert('Erro ao importar: ' + (err?.error?.detail || 'arquivo inválido'));
       },
@@ -200,12 +221,12 @@ export class AppComponent implements OnInit {
     }
 
     this.api.adicionarPalavra(en, pt).subscribe({
-      next: (res) => {
+      next: (res: { ok: boolean; status: UserStatus }) => {
         this.status = res.status;
         this.fecharModal();
         if (!this.cardAtual) this.carregarProximo();
       },
-      error: (err) => {
+      error: (err: { error?: { detail?: string } }) => {
         alert('Erro: ' + (err?.error?.detail || 'não foi possível salvar'));
       },
     });

@@ -23,8 +23,8 @@
     />
 
     <div class="auth-btns">
-      <button class="btn-blue-solid" (click)="autenticar('login')">Entrar</button>
-      <button class="btn-sec" (click)="autenticar('register')">Criar conta</button>
+      <button type="button" class="btn-blue-solid" (click)="autenticar('login')">Entrar</button>
+      <button type="button" class="btn-sec" (click)="autenticar('register')">Criar conta</button>
     </div>
 
     <div class="auth-erro">{{ authErro }}</div>
@@ -45,9 +45,9 @@
           hidden
           (change)="onFileSelected($event)"
         />
-        <button class="btn-sec blue" (click)="fileInput.click()">Importar JSON</button>
-        <button class="btn-sec" (click)="abrirModal()">+ Palavra</button>
-        <button class="btn-sec red" (click)="sair()">Sair</button>
+        <button type="button" class="btn-sec blue" (click)="fileInput.click()">Importar JSON</button>
+        <button type="button" class="btn-sec" (click)="abrirModal()">+ Palavra</button>
+        <button type="button" class="btn-sec red" (click)="sair()">Sair</button>
       </div>
     </div>
 
@@ -69,6 +69,7 @@
         <h1 class="palavra">{{ cardAtual ? cardAtual.en : 'Importe um JSON' }}</h1>
         <button
           *ngIf="cardAtual"
+          type="button"
           class="btn-audio"
           title="Ouvir pronúncia"
           (click)="falarPalavra()"
@@ -93,10 +94,12 @@
         [disabled]="!cardAtual || aguardandoProximo"
         placeholder="Digite a tradução em português..."
         autocomplete="off"
-        (keydown.enter)="processarAcao()"
+        (keydown.enter)="onEnterInput($event)"
       />
 
       <button
+        #btnAcao
+        type="button"
         class="btn-primary"
         [class.proximo]="aguardandoProximo"
         [disabled]="!cardAtual"
@@ -138,8 +141,8 @@
       />
 
       <div class="modal-actions">
-        <button class="btn-sec" (click)="fecharModal()">Cancelar</button>
-        <button class="btn-green-solid" (click)="salvarNovaPalavra()">Salvar</button>
+        <button type="button" class="btn-sec" (click)="fecharModal()">Cancelar</button>
+        <button type="button" class="btn-green-solid" (click)="salvarNovaPalavra()">Salvar</button>
       </div>
     </div>
   </div>
